@@ -1,0 +1,961 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+
+.primero {
+    width: 100%;
+    height: 70px;
+    background-color: #000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 100px;
+}
+
+.logo {
+    width: 20%;
+    color: white;
+}
+
+.menu {
+    display: flex;
+    gap: 40px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+
+.segundo {
+    width: 100%;
+    height: 550px;
+    background-color: #444;
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("assets/images/headerBg.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 100px;
+}
+
+.texto {
+    width: 50%;
+    color: white;
+}
+
+.texto h1 {
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+.texto h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.texto p {
+    font-size: 15px;
+    line-height: 25px;
+    margin-bottom: 30px;
+}
+
+.btn1 {
+    padding: 12px 30px;
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+    cursor: pointer;
+}
+
+
+.formulario {
+    width: 350px;
+    background-color: white;
+    text-align: center;
+}
+
+.formulario h2 {
+    background-color: #f1f1f1;
+    padding: 18px;
+    font-size: 20px;
+    color: #333;
+}
+
+.formulario h2 span {
+    color: #ff8b38;
+}
+
+.datos {
+    padding: 25px 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.datos input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    outline: none;
+    font-size: 14px;
+}
+
+.formulario button {
+    width: 100%;
+    padding: 18px;
+    background-color: #ff8b38;
+    color: white;
+    border: none;
+    font-size: 15px;
+}
+
+
+
+
+.tercero {
+    width: 100%;
+    min-height: 120px;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 100px;
+    box-shadow: 0 2px 5px #ccc;
+}
+
+.tercero .texto {
+    width: 35%;
+    color: #333;
+}
+
+.tercero .texto h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.tercero .texto p {
+    font-size: 14px;
+    color: #888;
+}
+
+.redes {
+    width: 60%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.redes img {
+    width: 45px;
+    height: 45px;
+}
+
+.cuarto {
+    width: 100%;
+    min-height: 450px;
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 100px;
+    gap: 40px;
+}
+
+
+.pestanas button {
+    width: 100px;
+    height: 100px;
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+
+
+.cuarto .texto {
+    width: 45%;
+    color: #333;
+}
+
+.cuarto .texto h2 {
+    margin-bottom: 25px;
+}
+
+.cuarto .texto p {
+    margin-bottom: 20px;
+    line-height: 25px;
+}
+
+.cuarto .texto button {
+    background-color: #ff8b38;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+}
+
+.informacion .sub{
+    color: #000;
+    margin-block-end: 5%;
+}
+
+.cuarto .imagen {
+    width: 30%;
+}
+
+.cuarto .informacion{
+    color: #999;
+}
+
+.cuarto .imagen img {
+    width: 100%;
+}
+
+.pestanas {
+    display: grid;
+    grid-template-columns: 100px;
+    grid-template-rows: 100px 100px 100px;
+}
+
+.botones {
+    display: grid;
+    grid-template-columns: 80px;
+    grid-template-rows: 80px 80px 80px;
+}
+
+.botones button {
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.botones button:first-child {
+    background-color: #ff8b38;
+}
+
+.BTN2{
+    background-color: #ff8b38;
+    width: 20%;
+    height: 40%;
+    border: none;
+    padding: 12px 25px;
+    font-size: 17px;
+    margin-top: 5%;
+}
+
+.cuarto .imagen {
+    width: 55%;
+}
+
+.quinto {
+    width: 100%;
+    min-height: 400px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 100px;
+}
+
+.quinto .imagen {
+    width: 40%;
+}
+
+.quinto .imagen img {
+    width: 100%;
+    box-shadow: 0 10px 15px #ccc;
+}
+
+.quinto .informacion {
+    width: 45%;
+    margin: 0;
+}
+
+.quinto .informacion h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.quinto .informacion p {
+    font-size: 15px;
+    color: #999;
+    line-height: 20px;
+    margin-bottom: 20px;
+}
+
+.puntos {
+    list-style: none;
+    margin-top: 25px;
+}
+
+.puntos li {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.puntos img {
+    width: 30px;
+    height: 30px;
+}
+
+.puntos li div {
+    flex: 1;
+}
+
+.puntos h3 {
+    font-size: 13px;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.puntos li p {
+    font-size: 12px;
+    color: #999;
+    line-height: 18px;
+}
+
+
+.sexto {
+    width: 100%;
+    min-height: 350px;
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 100px;
+    gap: 40px;
+}
+
+.sexto .informacion {
+    width: 50%;
+}
+
+.sexto .informacion h2 {
+    font-size: 22px;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+.sexto .informacion p {
+    font-size: 14px;
+    color: #999;
+    line-height: 20px;
+}
+
+.sexto .imagen {
+    width: 40%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sexto .imagen img {
+    width: 70%;
+}
+
+.caracteristicas {
+ display: flex;
+ padding: 7%;
+gap: 30px;
+}
+
+.septimo .titulo{
+  padding-left: 30%;
+}
+
+.septimo{
+    padding: 5%;
+}
+
+.septimo p{
+    color: #999;
+}
+
+
+.octavo {
+    width: 100%;
+    min-height: 550px;
+    background-color: #f5f5f5;
+    padding: 60px 100px;
+}
+
+.octavo .titulo {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.octavo .titulo h2 {
+    font-size: 25px;
+    font-weight: normal;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.octavo .titulo p {
+    font-size: 13px;
+    color: #999;
+}
+
+.precios {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 30px;
+}
+
+
+
+
+
+
+
+.pm{
+    background-color: #454545;
+    color: #f5f5f5;
+}
+
+.pb{
+    background-color: #454545;
+    color: #f5f5f5;
+}
+
+.px{
+    background-color: #454545;
+    color: #f5f5f5;
+}
+
+.A p .B p .empresarial p {
+    background-color: #333;
+    color: #ccc;
+    font-size: 14px;
+    font-style: italic;
+    padding: 10px;
+    border-bottom: 5px solid #ff8b38;
+}
+
+.C {
+    background-color: #ff8b38;
+    color: white;
+    padding: 12px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.precios ul {
+    background-color: white;
+    list-style: none;
+}
+
+.precios li {
+    background-color: white;
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    color: #999;
+    font-size: 14px;
+}
+
+
+.noveno {
+    width: 100%;
+    min-height: 400px;
+    background-color: white;
+    padding: 60px 100px;
+}
+
+.noveno .titulo {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.noveno .titulo h2 {
+    font-size: 25px;
+    font-weight: normal;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.noveno .titulo p {
+    font-size: 13px;
+    color: #999;
+}
+
+.opiniones {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.opiniones .primera .opiniones .segunda .opiniones .tercera {
+    width: 33%;
+}
+
+.globo {
+    background-color: #f5f5f5;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.globo p {
+    color: #888;
+    font-size: 13px;
+    line-height: 18px;
+}
+
+.persona h3 {
+    color: #333;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.persona p {
+    color: #999;
+    font-size: 12px;
+}
+
+.decimo {
+    width: 100%;
+    min-height: 250px;
+    background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url("assets/images/headerBg.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 100px;
+    text-align: center;
+}
+
+.decimo .titulo h2 {
+    color: white;
+    font-size: 25px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.decimo .texto p {
+    color: #ddd;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.btn3 {
+    padding: 10px 30px;
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+    cursor: pointer;
+}
+
+
+.once {
+    width: 100%;
+    min-height: 450px;
+    background-color: white;
+    padding: 60px 100px;
+}
+
+.once .titulo {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.once .titulo h2 {
+    font-size: 25px;
+    font-weight: normal;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.once .titulo p {
+    font-size: 13px;
+    color: #999;
+}
+
+.once .formulario {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    margin-bottom: 25px;
+}
+
+.once .datos {
+    width: 50%;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.once .datos input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-bottom: 1px solid #ddd;
+    font-size: 13px;
+}
+
+.once .mensaje {
+    width: 50%;
+}
+
+.once .mensaje textarea {
+    width: 100%;
+    height: 130px;
+    border: none;
+    border-bottom: 1px solid #ddd;
+    resize: none;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+.once .boton {
+    text-align: center;
+}
+
+.btn4 {
+    padding: 12px 25px;
+    background-color: #ff8b38;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.footer {
+    width: 100%;
+    min-height: 70px;
+    background-color: #000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.footer .redes {
+    width: 250px;
+    display: flex;
+    justify-content: center;
+}
+
+.footer .redes img {
+    width: 100%;
+    height: auto;
+}
+
+.footer .final p {
+    color: #aaa;
+    font-size: 10px;
+    margin-top: 10px;
+}
+
+
+@media (max-width: 480px) {
+
+    .primero {
+        height: auto;
+        flex-direction: column;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .logo {
+        width: 100%;
+        text-align: center;
+    }
+
+    .menu {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .menu a {
+        font-size: 12px;
+    }
+
+
+    .segundo {
+        height: auto;
+        flex-direction: column;
+        padding: 40px 25px;
+        gap: 30px;
+    }
+
+    .segundo .texto {
+        width: 100%;
+        text-align: center;
+    }
+
+    .segundo .texto h1 {
+        font-size: 45px;
+    }
+
+    .segundo .texto h2 {
+        font-size: 20px;
+    }
+
+    .segundo .texto p {
+        font-size: 13px;
+        line-height: 20px;
+    }
+
+    .formulario {
+        width: 100%;
+    }
+
+
+    .tercero {
+        flex-direction: column;
+        padding: 25px;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .tercero .texto {
+        width: 100%;
+    }
+
+    .tercero .redes {
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .redes img {
+        width: 30px;
+        height: 30px;
+    }
+
+
+    .cuarto {
+        flex-direction: column;
+        padding: 40px 25px;
+        gap: 30px;
+    }
+
+    .botones {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .botones button {
+        width: 80px;
+        height: 60px;
+    }
+
+    .cuarto .informacion {
+        width: 100%;
+        text-align: center;
+    }
+
+    .cuarto .informacion h2 {
+        font-size: 20px;
+    }
+
+    .cuarto .informacion p {
+        font-size: 13px;
+        line-height: 20px;
+    }
+
+    .BTN2 {
+        width: auto;
+        height: auto;
+    }
+
+    .cuarto .imagen {
+        width: 100%;
+    }
+
+
+    .quinto {
+        flex-direction: column;
+        padding: 40px 25px;
+        gap: 35px;
+    }
+
+    .quinto .imagen {
+        width: 100%;
+    }
+
+    .quinto .informacion {
+        width: 100%;
+    }
+
+    .quinto .informacion h2 {
+        font-size: 20px;
+    }
+
+    .quinto .informacion p {
+        font-size: 13px;
+    }
+
+    .puntos li {
+        gap: 10px;
+    }
+
+
+    .sexto {
+        flex-direction: column;
+        padding: 40px 25px;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .sexto .informacion {
+        width: 100%;
+    }
+
+    .sexto .imagen {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .sexto .imagen img {
+        width: 70%;
+    }
+
+
+    .septimo {
+        padding: 40px 25px;
+        text-align: center;
+    }
+
+    .septimo .titulo {
+        padding: 0;
+    }
+
+    .septimo .titulo h2 {
+        font-size: 20px;
+    }
+
+    .caracteristicas {
+        flex-direction: column;
+        padding: 30px 0;
+        gap: 35px;
+    }
+
+    .caracteristicas .primera, .caracteristicas .segunda, .caracteristicas .tercera {
+        width: 100%;
+    }
+
+    .caracteristicas img {
+        max-width: 60px;
+    }
+
+
+    .octavo {
+        padding: 40px 25px;
+    }
+
+    .octavo .titulo {
+        margin-bottom: 35px;
+    }
+
+    .octavo .titulo h2 {
+        font-size: 20px;
+    }
+
+    .precios {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .A, .B, .empresarial {
+        width: 100%;
+    }
+
+
+    .noveno {
+        padding: 40px 25px;
+    }
+
+    .noveno .titulo h2 {
+        font-size: 20px;
+    }
+
+    .opiniones {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .opiniones .primera,
+    .opiniones .segunda,
+    .opiniones .tercera {
+        width: 100%;
+    }
+
+
+    .decimo {
+        padding: 40px 25px;
+    }
+
+    .decimo .titulo h2 {
+        font-size: 20px;
+    }
+
+    .decimo .texto {
+        width: 100%;
+    }
+
+
+    .once {
+        padding: 40px 25px;
+    }
+
+    .once .titulo h2 {
+        font-size: 20px;
+    }
+
+    .once .formulario {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .once .datos {
+        width: 100%;
+    }
+
+    .once .mensaje {
+        width: 100%;
+    }
+
+    .once .mensaje textarea {
+        height: 100px;
+    }
+
+
+    .footer {
+        padding: 20px;
+    }
+
+    .footer .redes {
+        width: 200px;
+    }
+
+}
+
+
